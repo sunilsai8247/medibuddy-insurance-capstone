@@ -1,0 +1,328 @@
+{
+  "shape": [
+    1338,
+    11
+  ],
+  "nulls": {
+    "policy_no": 0,
+    "children": 0,
+    "smoker": 0,
+    "region": 0,
+    "age": 0,
+    "sex": 0,
+    "bmi": 0,
+    "charges": 0,
+    "bmi_cat": 0,
+    "age_group": 0,
+    "obese": 0
+  },
+  "dup_policy_no": 0,
+  "dup_feature_rows_ignoring_policy": 1,
+  "q1_gender": {
+    "summary": {
+      "female": {
+        "count": 662,
+        "mean": 12569.58,
+        "median": 9412.96,
+        "std": 11128.7,
+        "min": 1607.51,
+        "max": 63770.43
+      },
+      "male": {
+        "count": 676,
+        "mean": 13956.75,
+        "median": 9369.62,
+        "std": 12971.03,
+        "min": 1121.87,
+        "max": 62592.87
+      }
+    },
+    "welch_t_stat": 2.1009,
+    "welch_p_value": 0.0358,
+    "mannwhitney_u": 226208.0,
+    "mannwhitney_p_value": 0.7287,
+    "cohens_d": 0.1147,
+    "smoker_rate_by_sex": {
+      "female": 0.1737,
+      "male": 0.2352
+    },
+    "sex_smoker_chi2_p": 0.0065,
+    "ols_sex_male_coef": -131.31,
+    "ols_sex_male_p": 0.6933
+  },
+  "q2_average_spend": {
+    "count": 1338,
+    "total_spend_inr": 17755824.99,
+    "mean_inr": 13270.42,
+    "median_inr": 9382.03,
+    "std_inr": 12110.01,
+    "iqr_inr": 11899.63,
+    "ci95_low_inr": 12620.95,
+    "ci95_high_inr": 13919.89,
+    "min_inr": 1121.87,
+    "max_inr": 63770.43
+  },
+  "q3_region": {
+    "summary": {
+      "northeast": {
+        "count": 324,
+        "mean_charges": 13406.3845,
+        "median_charges": 10057.652,
+        "std_charges": 11255.8031,
+        "mean_bmi": 29.1735,
+        "mean_age": 39.2685,
+        "smoker_rate": 0.2068
+      },
+      "northwest": {
+        "count": 325,
+        "mean_charges": 12417.5754,
+        "median_charges": 8965.7958,
+        "std_charges": 11072.2769,
+        "mean_bmi": 29.1998,
+        "mean_age": 39.1969,
+        "smoker_rate": 0.1785
+      },
+      "southeast": {
+        "count": 364,
+        "mean_charges": 14735.4114,
+        "median_charges": 9294.1319,
+        "std_charges": 13971.0986,
+        "mean_bmi": 33.356,
+        "mean_age": 38.9396,
+        "smoker_rate": 0.25
+      },
+      "southwest": {
+        "count": 325,
+        "mean_charges": 12346.9374,
+        "median_charges": 8798.593,
+        "std_charges": 11557.1791,
+        "mean_bmi": 30.5966,
+        "mean_age": 39.4554,
+        "smoker_rate": 0.1785
+      }
+    },
+    "anova_f": 2.9696,
+    "anova_p": 0.0309,
+    "kruskal_h": 4.7342,
+    "kruskal_p": 0.1923,
+    "non_smoker_anova_p": 0.0917
+  },
+  "q4_children": {
+    "summary": {
+      "0": {
+        "count": 574,
+        "mean": 12365.98,
+        "median": 9856.95,
+        "std": 12023.29
+      },
+      "1": {
+        "count": 324,
+        "mean": 12731.17,
+        "median": 8483.87,
+        "std": 11823.63
+      },
+      "2": {
+        "count": 240,
+        "mean": 15073.56,
+        "median": 9264.98,
+        "std": 12891.37
+      },
+      "3": {
+        "count": 157,
+        "mean": 15355.32,
+        "median": 10600.55,
+        "std": 12330.87
+      },
+      "4": {
+        "count": 25,
+        "mean": 13850.66,
+        "median": 11033.66,
+        "std": 9139.22
+      },
+      "5": {
+        "count": 18,
+        "mean": 8786.04,
+        "median": 8589.57,
+        "std": 3808.44
+      }
+    },
+    "pearson_r": 0.068,
+    "pearson_p": 0.0129,
+    "spearman_rho": 0.1333,
+    "spearman_p": 0.0,
+    "anova_f": 3.2969,
+    "anova_p": 0.0058,
+    "kruskal_h": 29.4871,
+    "kruskal_p": 0.0
+  },
+  "q5_bmi": {
+    "overall_pearson_r": 0.1983,
+    "overall_pearson_p": 2.4590855351168107e-13,
+    "overall_spearman_rho": 0.1194,
+    "overall_spearman_p": 0.0,
+    "smoker_pearson_r": 0.8065,
+    "smoker_pearson_p": 5.019668631795055e-64,
+    "non_smoker_pearson_r": 0.084,
+    "non_smoker_pearson_p": 0.0061,
+    "bmi_category_summary": {
+      "Underweight (<18.5)": {
+        "count": 20,
+        "mean": 8852.2,
+        "median": 6759.26,
+        "std": 7735.04
+      },
+      "Normal (18.5-24.9)": {
+        "count": 225,
+        "mean": 10409.34,
+        "median": 8603.82,
+        "std": 7505.58
+      },
+      "Overweight (25.0-29.9)": {
+        "count": 386,
+        "mean": 10987.51,
+        "median": 8659.38,
+        "std": 8039.46
+      },
+      "Obese (>=30.0)": {
+        "count": 707,
+        "mean": 15552.34,
+        "median": 9964.06,
+        "std": 14552.32
+      }
+    },
+    "smoker_x_bmi_summary": {
+      "no|Underweight (<18.5)": {
+        "count": 15,
+        "mean": 5532.99,
+        "median": 3732.63,
+        "std": 3897.21
+      },
+      "no|Normal (18.5-24.9)": {
+        "count": 175,
+        "mean": 7685.66,
+        "median": 6593.51,
+        "std": 5828.66
+      },
+      "no|Overweight (25.0-29.9)": {
+        "count": 312,
+        "mean": 8257.96,
+        "median": 7063.92,
+        "std": 5900.93
+      },
+      "no|Obese (>=30.0)": {
+        "count": 562,
+        "mean": 8842.69,
+        "median": 8076.05,
+        "std": 6104.79
+      },
+      "yes|Underweight (<18.5)": {
+        "count": 5,
+        "mean": 18809.82,
+        "median": 15006.58,
+        "std": 8110.51
+      },
+      "yes|Normal (18.5-24.9)": {
+        "count": 50,
+        "mean": 19942.22,
+        "median": 19479.9,
+        "std": 4202.48
+      },
+      "yes|Overweight (25.0-29.9)": {
+        "count": 74,
+        "mean": 22495.87,
+        "median": 21215.43,
+        "std": 5140.56
+      },
+      "yes|Obese (>=30.0)": {
+        "count": 145,
+        "mean": 41557.99,
+        "median": 40904.2,
+        "std": 6031.47
+      }
+    }
+  },
+  "q6_smoker": {
+    "summary": {
+      "no": {
+        "count": 1064,
+        "mean": 8434.27,
+        "median": 7345.41,
+        "std": 5993.78,
+        "min": 1121.87,
+        "max": 36910.61
+      },
+      "yes": {
+        "count": 274,
+        "mean": 32050.23,
+        "median": 34456.35,
+        "std": 11541.55,
+        "min": 12829.46,
+        "max": 63770.43
+      }
+    },
+    "smoker_share_of_policies_pct": 20.48,
+    "smoker_share_of_total_spend_pct": 49.46,
+    "mean_ratio_smoker_to_non_smoker": 3.8,
+    "welch_t_stat": 32.7519,
+    "welch_p_value": 5.889464446716244e-103,
+    "mannwhitney_p_value": 5.270233444503571e-130,
+    "cohens_d": 3.1613
+  },
+  "q7_age": {
+    "pearson_r": 0.299,
+    "pearson_p": 4.886693331718663e-29,
+    "spearman_rho": 0.5344,
+    "spearman_p": 1.130692027803595e-99,
+    "linear_slope_inr_per_year_overall": 257.72,
+    "linear_slope_inr_per_year_non_smokers": 267.25,
+    "age_group_summary": {
+      "18-25": {
+        "count": 306,
+        "mean": 9087.02,
+        "median": 2636.02,
+        "std": 11756.77
+      },
+      "26-35": {
+        "count": 268,
+        "mean": 10495.16,
+        "median": 4900.58,
+        "std": 11349.44
+      },
+      "36-45": {
+        "count": 264,
+        "mean": 13493.49,
+        "median": 7442.57,
+        "std": 12096.98
+      },
+      "46-55": {
+        "count": 284,
+        "mean": 15986.9,
+        "median": 10477.96,
+        "std": 11367.4
+      },
+      "56-64": {
+        "count": 216,
+        "mean": 18795.99,
+        "median": 13429.65,
+        "std": 11482.26
+      }
+    },
+    "min_age": 18,
+    "max_age": 64
+  },
+  "q8_bmi_discounts": {
+    "healthy_bmi_count": 225,
+    "healthy_bmi_mean": 10409.34,
+    "non_obese_mean": 10713.67,
+    "obese_mean": 15552.34,
+    "obese_vs_non_obese_welch_p": 3.5040049055618946e-14,
+    "obese_vs_non_obese_mw_p": 0.00010880685597569976,
+    "smoker_non_obese_mean": 21363.22,
+    "smoker_obese_mean": 41557.99,
+    "smoker_obese_vs_non_obese_p": 1.8781988960137473e-88,
+    "non_smoker_non_obese_mean": 7977.03,
+    "non_smoker_obese_mean": 8842.69,
+    "non_smoker_obese_vs_non_obese_welch_p": 0.0183,
+    "non_smoker_obese_vs_non_obese_mw_p": 0.0053
+  }
+}
